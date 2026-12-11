@@ -6,9 +6,9 @@
 
 ## The entry
 
-> At 2:13 a.m. your session expired, and the form you spent 40 minutes filling — every field, every careful word — logged itself out first. Please log in again.
+> At 2:13 a.m. your session expired, and the form you spent 40 minutes filling — every field, every careful word — vanished with it. Please log in again.
 
-One line, 158 characters. The most painful version of "your session has expired, please log in again": not a timeout, but a betrayal — the form you poured 40 minutes into walked out before you did, and all that's left is the polite little notice asking you to start over.
+One line, 151 characters. The most painful version of "your session has expired, please log in again": not a timeout, but a betrayal — the form you poured 40 minutes into walked out before you did, and all that's left is the polite little notice asking you to start over.
 
 ## How it works
 
